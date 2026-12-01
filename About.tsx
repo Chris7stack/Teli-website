@@ -23,7 +23,7 @@ export default function About() {
       name: "Dr. Edward J. Valeau", 
       role: "President / CEO", 
       bio: "Dr. Edward J. Valeau is president emeritus of the Hartnell Community College District, where he served from 1995 to 2007. He is an internationally recognized expert on community college leadership development, policy formulation, and global higher education partnerships.", 
-      img: "https://raw.githubusercontent.com/Chris7stack/Teli-website/813c0684fe46dfe15412d206d35d17d486ae5d8d/public/images/edward-valeau.jpeg"
+      img: "https://raw.githubusercontent.com/Chris7stack/Teli-website/813c0684fe46dfe15412d206d35d17d486ae5d8d/public/images/edward-valeau1.jpeg"
     },
     { 
       name: "Dr. Belle Wheelan", 
