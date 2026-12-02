@@ -203,7 +203,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CTA Section */}
+     {/* CTA Section */}
       <section className="py-24">
         <div className="max-w-5xl mx-auto px-6">
           <div className="bg-brand-primary rounded-3xl p-12 md:p-20 text-center relative overflow-hidden shadow-2xl">
@@ -213,11 +213,11 @@ export default function Home() {
             <div className="relative z-10">
               <h2 className="text-4xl md:text-5xl text-white mb-6">Ready to Transform Your Leadership?</h2>
               <p className="text-slate-300 mb-10 max-w-2xl mx-auto text-lg">
-                Join our next cohort of transformative community college leaders. Applications are now open for the 2027 TELI Leadership Fellows cohort.
+                Join our next cohort of transformative community college leaders. Reach out to learn more about the 2027 TELI Leadership Fellows cohort.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link to="/apply" className="px-8 py-4 bg-brand-accent text-brand-primary rounded-xl font-bold hover:bg-white transition-colors shadow-lg">
-                  Apply Now
+                <Link to="/contact" className="px-8 py-4 bg-brand-accent text-brand-primary rounded-xl font-bold hover:bg-white transition-colors shadow-lg">
+                  Contact Us
                 </Link>
               </div>
             </div>
