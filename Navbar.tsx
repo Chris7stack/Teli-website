@@ -30,7 +30,7 @@ export default function Navbar() {
     { name: 'Contact', path: '/contact' },
   ];
 
-  return (
+return (
     <nav
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4',
@@ -56,8 +56,10 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link 
-            to="/apply" 
+          <a
+            href="https://www.zeffy.com/en-US/donation-form/donate-to-the-transformative-education-leadership-institute-teli"
+            target="_blank"
+            rel="noopener noreferrer"
             className="px-5 py-2.5 bg-brand-primary hover:bg-brand-primary/90 text-white rounded-xl font-bold text-sm transition-all shadow-sm hover:shadow-md uppercase tracking-wider"
           >
  Donate
