@@ -60,8 +60,8 @@ export default function Navbar() {
             to="/apply" 
             className="px-5 py-2.5 bg-brand-primary hover:bg-brand-primary/90 text-white rounded-xl font-bold text-sm transition-all shadow-sm hover:shadow-md uppercase tracking-wider"
           >
-            Apply
-          </Link>
+ Donate
+          </a>
         </div>
 
         {/* Mobile Toggle */}
@@ -90,13 +90,15 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Link
-            to="/apply"
+          <a
+            href="https://www.zeffy.com/en-US/donation-form/donate-to-the-transformative-education-leadership-institute-teli"
+            target="_blank"
+            rel="noopener noreferrer"
             className="w-full text-center px-5 py-3 bg-brand-primary text-white rounded-xl font-bold hover:bg-brand-primary/90 transition-colors shadow-sm uppercase tracking-wider mt-2"
             onClick={() => setIsOpen(false)}
           >
-            Apply
-          </Link>
+            Donate
+          </a>
         </motion.div>
       )}
     </nav>
